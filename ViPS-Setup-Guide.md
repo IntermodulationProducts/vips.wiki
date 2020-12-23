@@ -15,8 +15,6 @@ We’ll now go through all the sections and settings within ViPS and explain wha
 
 As the name implies, this section lets users perform general instrument configuration that affects the whole measurement.
 
-![General settings image here](blob:https://qtl-team.atlassian.net/800a72e5-12db-4fdc-9016-1e5563e6f44b#media-blob-url=true&id=e2615b2a-89b6-4df2-8558-9c41000b1ef3&contextId=304283657&collection=contentId-304283657)
-
 **Number of averages** specifies the number of times the total measurement will be repeated and averaged over (using interleaved averaging). This value has no impact on the number of iterations.
 
 **Trigger period** sets the length in seconds of one iteration of your measurement.
@@ -83,7 +81,7 @@ ViPS’s main purpose is to set up a sequence of pulses to be outputted with Viv
 
 ### Pulse setup
 
-A pulse sequence consists of a number of _pulse definitions_, and the standard way of defining them is by setting the port’s mode to _Define_. Up to 16 of these pulse definitions can then be made on a single port, but the same pulse can be used multiple times by giving it multiple values for **Start times** (see image to the right). A pulse also needs a **Template** (see section _Envelope template configuration_ above), and values for **Amplitude scale**, **Carrier frequency**, and **Phase**. Phase is given on the form of π radians, such that an input value of 0.5 is interpreted as π/2 rad.
+A pulse sequence consists of a number of _pulse definitions_, and the standard way of defining them is by setting the port’s mode to _Define_. Up to 16 of these pulse definitions can then be made on a single port, but the same pulse can be used multiple times by giving it multiple values for **Start times**. A pulse also needs a **Template** (see section _Envelope template configuration_ above), and values for **Amplitude scale**, **Carrier frequency**, and **Phase**. Phase is given on the form of π radians, such that an input value of 0.5 is interpreted as π/2 rad.
 
 > The phases of individual pulses' carrier waves are currently synchronised to the starting time of the first pulse in the iteration of the same frequency. The **phase** value of a pulse definition will shift the carrier wave’s phase in relation to this synchronised phase. This can be changed such that all pulses are synchronised to the starting time of the current iteration instead, by swapping the phase sync setting in **General Settings**.
 
