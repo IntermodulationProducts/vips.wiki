@@ -1,5 +1,3 @@
-# ViPS setup guide
-
 The *Vivace Pulse Sequencer (ViPS)* is used to set up a sequence of pulses of different shapes and types, which will then be outputted by Vivace. Results are returned to ViPS based on where and how you have defined sampling pulses. These different sampling windows can be extracted via the **Port [1-8] - Time trace** output variables.
 
 When setting up a pulse sequence, you will work within a single _trigger period_, which is a period of time you decide yourself through an instrument setting. Along with defining the shapes, lengths, frequencies etc. of the pulses to be emitted, you will have to specify when in time these pulses should be emitted within this trigger period. One of these trigger period sequences will be outputted back to back for every _iteration_ in the setup. Iterations are based on the value of the **Iterations** setting in the section **General settings**. In each one of these iterations, the defined sequence will be modified in the following ways: 
